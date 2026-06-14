@@ -1,0 +1,55 @@
+{
+  "project": "credit_card_fraud_detection",
+  "selected_by": "test_accuracy",
+  "model_name": "RF + SMOTE",
+  "model_type": "ML",
+  "feature_columns": [
+    "Time",
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8",
+    "V9",
+    "V10",
+    "V11",
+    "V12",
+    "V13",
+    "V14",
+    "V15",
+    "V16",
+    "V17",
+    "V18",
+    "V19",
+    "V20",
+    "V21",
+    "V22",
+    "V23",
+    "V24",
+    "V25",
+    "V26",
+    "V27",
+    "V28",
+    "Amount"
+  ],
+  "class_names": [
+    "Non-Fraud",
+    "Fraud"
+  ],
+  "metrics": {
+    "test_accuracy": 0.9995259997893332,
+    "fraud_precision": 0.898876404494382,
+    "fraud_recall": 0.8163265306122449,
+    "non_fraud_precision": 0.9996835053540344,
+    "non_fraud_recall": 0.9998417276308385,
+    "fraud_f1": 0.8556149732620321
+  },
+  "best_by_fraud_f1": {
+    "model_name": "RF + SMOTE",
+    "model_type": "ML",
+    "fraud_f1": 0.8556149732620321
+  }
+}
