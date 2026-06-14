@@ -33,10 +33,23 @@ Commit `artifacts/*.pkl` and `metadata.json` so Cloud can load the model without
 
 ## 3. Streamlit Community Cloud
 
-1. [https://share.streamlit.io](https://share.streamlit.io) → **New app**
-2. **Main file path:** `app.py`
-3. **Advanced settings → Python 3.12** (not 3.14)
-4. Deploy
+1. Open [https://share.streamlit.io](https://share.streamlit.io) and sign in with **GitHub**.
+2. Click **Create app** → **Yup, I have an app** (or **New app**).
+3. Fill in:
+
+| Field | Value |
+|-------|--------|
+| **Repository** | `PRANABDUTTA/credit-card-fraud` |
+| **Branch** | `main` |
+| **Main file path** | `fraud-detection-streamlit/app.py` |
+
+4. Click **Advanced settings**:
+   - **Python version:** **3.12** (or **3.11**) — **not 3.14**
+5. Click **Deploy**.
+
+Streamlit installs from `fraud-detection-streamlit/requirements.txt` (next to `app.py`).
+
+**Live app URL** will look like: `https://credit-card-fraud-xxxx.streamlit.app`
 
 ## 4. After model changes
 
